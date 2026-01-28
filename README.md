@@ -53,7 +53,7 @@ All subsequent commands should be run within this shell.
 #### Download AirSim Environment
 
 ```bash
-./scripts/download-airsim.sh
+pixi run download-airsim
 ```
 
 This will:
@@ -66,7 +66,7 @@ This will:
 #### Download QGroundControl
 
 ```bash
-./scripts/download-qground.sh
+pixi run download-qground
 ```
 
 This will:
@@ -80,7 +80,7 @@ This will:
 Compile ArduCopter for SITL:
 
 ```bash
-./scripts/build-ardupilot-sitl.sh
+pixi run build-ardupilot
 ```
 
 This will:
@@ -100,7 +100,7 @@ Build options:
 Check that all components are ready:
 
 ```bash
-./scripts/check-simulation.sh
+pixi run check
 ```
 
 This validates:
@@ -145,7 +145,7 @@ Optimized parameters for AirSim SITL:
 Start all components together:
 
 ```bash
-./scripts/run-simulation.sh
+pixi run simulation
 ```
 
 Options:
@@ -244,7 +244,7 @@ The `simulation` environment defined in `pixi.toml` provides:
 If ArduPilot build fails:
 
 ```bash
-./scripts/build-ardupilot-sitl.sh --clean
+pixi run build-ardupilot --clean
 ```
 
 ### Missing Dependencies
@@ -261,7 +261,7 @@ Re-run the download script to reset settings:
 
 ```bash
 rm -rf .airsim_ardupilot/airsim/settings.json
-./scripts/download-airsim.sh
+pixi run download-airsim
 ```
 
 ## 📝 Notes

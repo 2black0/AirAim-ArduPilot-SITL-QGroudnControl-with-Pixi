@@ -35,3 +35,11 @@ pyserial = "*"
 packaging = "*"
 monotonic = "*"
 
+# Tasks
+[tasks]
+download-airsim = { cmd = "./scripts/download-airsim.sh", description = "Download AirSim environment" }
+download-qground = { cmd = "./scripts/download-qground.sh", description = "Download QGroundControl" }
+build-ardupilot = { cmd = "./scripts/build-ardupilot-sitl.sh", description = "Build ArduPilot SITL" }
+check = { cmd = "./scripts/check-simulation.sh", description = "Check simulation components" }
+simulation = { cmd = "./scripts/run-simulation.sh", description = "Run the complete simulation" }
+
